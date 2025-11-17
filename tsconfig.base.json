@@ -1,0 +1,32 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "paths": {
+      "@immigrant-classroom/ui": ["packages/ui/src/index.ts"],
+      "@immigrant-classroom/domain-model": [
+        "packages/domain-model/src/index.ts"
+      ],
+      "@immigrant-classroom/supabase-client": [
+        "packages/supabase-client/src/index.ts"
+      ],
+      "@immigrant-classroom/scheduling": ["packages/scheduling/src/index.ts"],
+      "@immigrant-classroom/utils": ["packages/utils/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
