@@ -43,6 +43,18 @@ Thumbs.db
 .cursor/rules/nx-rules.mdc
 .github/instructions/nx.instructions.md
 
-# Next.js
+# Env & build
+.env
+.env.*.local
 .next
 out
+coverage
+.turbo
+
+# pnpm artifacts (keep lockfiles tracked)
+.pnpm-store/
+**/.pnpm-store/
+node_modules/.pnpm/
+.pnpm-debug.log
+.pnpm-state.json
+.pnpmfile.cjs
